@@ -79,8 +79,6 @@ def search_restaurants(zipcode, mood):
     keyword = mood_categories[mood]["keyword"]
     radius = mood_categories[mood]["radius"]
 
-    
-
     url = "https://places.googleapis.com/v1/places:searchText"
     headers = {
     "Content-Type": "application/json",
@@ -138,7 +136,7 @@ def search_restaurants(zipcode, mood):
         )
     return restaurants
 
-
+# test
 if __name__ == "__main__":
     print(zipcode_coordinates("98012"))
     print(search_restaurants("98012", "Healthy"))
