@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+
+{% if error %}
+<div class="alert alert-danger">
+    {{ error }}
+</div>
+{% endif %}
+
+<form action="/results" method="POST">
+    <div class="content-container">
+        <div class="zip-section">
+         <label for="zipcode">ZIP Code</label>
+         <input type="text" id="zipcode" name="zipcode" maxlength="5" required>
+        </div>
+
+        <div class="mood-section">
+         <label for="mood">Mood</label>
+        </div>
+
+        <div class="mood-buttons">
+         <input type="radio" name="mood" id="tired" value="Tired">
+         <label for="tired">Tired</label>
+
+         <input type="radio" name="mood" id="quick-bite" value="Quick Bite">
+         <label for="quick-bite">Quick Bite</label>
+
+         <input type="radio" name="mood" id="celebrating" value="Celebrating">
+         <label for="celebrating">Celebrating</label>
+
+         <input type="radio" name="mood" id="healthy" value="Healthy" required>
+         <label for="healthy">Healthy</label>
+        </div>
+
+        <button type="submit">Search</button>
+    </div>
+</form>
+
+{% endblock %}

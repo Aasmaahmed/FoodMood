@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="results-title">Your FoodMood Matches</h2>
+<p class="lead text-center text-muted">
+    Restaurant recommendations tailored to your mood and location.
+</p>
+
+
+<div class="row">
+    {% for restaurant in restaurants %}
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 position-relative">
+
+                {% if loop.first %}
+                    <div class="badge bg-success position-absolute m-2">
+                        ⭐ Top Match
+                    </div>
+                {% endif %}
+
+                {% if restaurant.photo_url %}
+                <img src="{{ restaurant.photo_url }}"
+                    class="card-img-top"
+                    alt="{{ restaurant.name }}">
+                {% endif %}
+
+                <div class = "card-body">
+                <h5 class="card-title">{{ restaurant.name }}</h5>
+
+                  <div class="restaurant-meta">
+
+                        <span class="badge bg-warning text-dark">
+                            ⭐ {{ restaurant.rating }}
+                        </span>
+
+                        <span class="badge bg-secondary">
+                            📍 {{ restaurant.distance }} mi
+                        </span>
+
+                        <span class="badge bg-light text-dark border">
+                            {{ restaurant.food_type }}
+                        </span>
+
+                  </div>
+
+                  <p class="small text-muted">
+                        {{ restaurant.address }}
+                  </p>
+
+                  <p class="card-text text-muted">
+                     {{ restaurant.explanation }}
+                  </p>
+
+                  <div class="card-actions">
+                    <button class="btn foodmood-small-btn favorite-btn" onclick="toggleFavorite(this)">
+                        ♡ Favorite
+                    </button>
+
+                    <a href="{{ restaurant.google_link }}" target="_blank" class="btn foodmood-small-btn">
+                        View Details
+                    </a>
+                  </div>
+                </div>
+            </div>
+        </div>
+    {% endfor %}
+</div>
+
+{% endblock %}
+

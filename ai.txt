@@ -1,0 +1,6 @@
+Used ai to help with .mood-buttons formate in CSS
+used ai to help me with alignment of front end where it introduced containers.
+Use of continue for checking the rating
+used ai to help debug why images do not appear in web browser.
+ai helped me user "required" when i want to make sure the user has entered something before allowing the search function.
+ai help with debugging the visual look (html and css) of the result pade mainly since the boxes alignment was ot good. 

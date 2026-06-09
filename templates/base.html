@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodMood</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    
+</head>
+
+<script>
+function toggleFavorite(button) {
+    if (button.classList.contains("saved")) {
+        button.innerHTML = "♡ Favorite";
+        button.classList.remove("saved");
+    } else {
+        button.innerHTML = "❤️ Saved";
+        button.classList.add("saved");
+    }
+}
+</script>
+
+<body>
+
+    <h1>FoodMood</h1>
+
+    <div class="container mt-4">
+        {% block content %}
+        {% endblock %}
+
+    </div>
+</body>
+</html>

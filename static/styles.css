@@ -1,0 +1,222 @@
+h1 {
+    font-family: Georgia, serif;
+    font-size: 90px;
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 60px;
+    color: #4c0114;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faefe2;
+    padding:40px;
+}
+
+form {
+    width: 70%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+input[text="text"] {
+    font-family: Arial, sans-serif;
+    width: 100%;
+    padding: 18px;
+    font-size: 22px;
+    border-radius: 10px;
+    border: 1px solid #c9b8a8;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-container {
+    width: 80%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.zip-section{
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.zip-section input{
+    width: 500px;
+    padding: 18px;
+    font-size: 20px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+.mood-section{
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+.mood-buttons {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.mood-buttons input[type="radio"] {
+    display: none;
+}
+
+.mood-buttons label {
+    width: 200px;
+    height: 95px;
+    font-size: 20px;
+    font-weight: 700;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background-color: white;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.mood-buttons label:hover {
+    background-color: #4c0114;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.mood-buttons input[type="radio"]:checked + label {
+    background-color:#4c0114;
+    color: white;
+}
+
+button{
+    display: block;
+    margin: 50px auto 0 auto;
+    width: 320px;
+    padding:18px;
+    background-color:#4c0114;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color:  #4c011494;
+}
+
+.results-title {
+    text-align: center;
+    color: #4c0114b7;
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+.results-container {
+    width: 80%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.restaurant-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.restaurant-card h3 {
+    color: #4c011494;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.card {
+    transition: all 0.3s ease;
+    border-radius: 15px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    margin-top: auto;
+}
+
+.location-text {
+    font-size: 14px;
+    color: #6b7280;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.badge {
+    font-size: 14px;
+    padding: 6px 10px;
+    margin-right: 5px;
+}
+
+.restaurant-meta {
+    margin-bottom: 15px;
+} 
+
+.restaurant-meta {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.restaurant-meta .badge {
+    font-size: 14px;
+    padding: 6px 10px;
+}
+
+.bg-light.border {
+    max-width: fit-content;
+}
+
+.foodmood-small-btn {
+    width: 180px;
+    height: 45px;
+    border: 2px solid #5c0016;
+    color: #5c0016;
+    background-color: white;
+    font-weight: 600;
+}
+
+.foodmood-small-btn:hover,.favorite-btn.saved {
+    background-color: #5c0016;
+    color: white;
+}
